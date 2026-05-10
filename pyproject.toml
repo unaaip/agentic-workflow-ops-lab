@@ -1,0 +1,24 @@
+[project]
+name = "agentic-workflow-ops-lab"
+version = "0.1.0"
+description = "Free local lab to compare complex agentic workflows for incident response without paid LLM APIs."
+requires-python = ">=3.10"
+dependencies = [
+  "pydantic>=2.5.0",
+  "scikit-learn>=1.4.0",
+  "networkx>=3.2.1",
+  "rich>=13.7.0",
+  "typer>=0.12.3",
+  "chainlit>=1.1.0",
+  "pandas>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0", "ruff>=0.4.0"]
+
+[tool.ruff]
+line-length = 100
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
